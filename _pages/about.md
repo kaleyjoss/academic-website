@@ -28,8 +28,6 @@ latest_posts:
 
 I am a quantitative researcher at New York University, where I am also completing an M.S. in Data Science. My current work focuses on criminal justice fines and fees, and on missing data in national arrest records.
 
-At NYU, I build and maintain data pipelines for 12 federal economic, health and policy datasets. I also coordinate a team of professors, statisticians and graduate students on an NIH study that uses causal inference to estimate the impact of a fiscal policy change. To study gaps in FBI arrest data, I built a [simulation framework](https://github.com/kaleyjoss/ucr-imputation) that benchmarks five imputation methods.
-
 Before NYU, I was a research specialist at Rutgers and Princeton, where I ran fMRI data collection and built processing pipelines for imaging, smartphone and survey data. I hold a B.A. in Economics from the University of Washington.
 
 <!-- The two lists below are built automatically. To add or edit papers, change the files in _bibliography/, not this page. -->
