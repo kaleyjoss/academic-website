@@ -26,6 +26,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+<!-- Makes the whole name at the top bold (the theme only bolds the first name) -->
+<style>
+  .post-title {
+    font-weight: bold;
+  }
+</style>
+
 I am a quantitative researcher at New York University, where I am also completing an M.S. in Data Science. My current work focuses on criminal justice fines and fees, and on missing data in national arrest records.
 
 Before NYU, I was a research specialist at Rutgers and Princeton, where I ran fMRI data collection and built processing pipelines for imaging, smartphone and survey data. I hold a B.A. in Economics from the University of Washington.
